@@ -40,6 +40,19 @@ FIX Restoration operates as a licensed contractor under Utah state regulations. 
 
 When you authorize us to communicate with your insurance carrier, we will share documentation, photographs, moisture readings, scope of loss reports, necessary to support your claim. We do not share your information with any third party beyond what you specifically authorize. See our Privacy Policy for full details on how information is handled.
 
+## SMS / Text Messaging Terms
+
+FIX Restoration runs a customer care text program for customers and people who ask us to contact them about our services. By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to these terms.
+
+- **Program:** FIX Restoration customer care texts about your request: confirmations, scheduling, appointment reminders, technician arrival times, job updates, and follow-up after the job. We do not send marketing texts to anyone who has not separately opted in to them.
+- **Message frequency:** Message frequency varies.
+- **Cost:** Msg and data rates may apply.
+- **Opting out and help:** Reply STOP to opt out, HELP for help. After STOP you will receive one final message confirming you have been unsubscribed, and no further texts will be sent unless you opt in again.
+- **Support:** call us at (801) 930-9750 or email scott.noland@gofloodpros.com.
+- **Not a condition of purchase:** consent to receive text messages is not a condition of purchasing any goods or services from us.
+- **Carriers:** Carriers are not liable for delayed or undelivered messages.
+- **Privacy:** we never share or sell your mobile number or your text messaging opt-in data and consent with third parties or affiliates for marketing purposes. See our [Privacy Policy](/privacy/).
+
 ## Dispute Resolution
 
 If a dispute arises from services provided, we ask that you contact us directly at scott.noland@gofloodpros.com or (801) 930-9750 so we can work toward a resolution. If direct resolution is not possible, disputes will be governed by the laws of the State of Utah, with venue in Utah County.
