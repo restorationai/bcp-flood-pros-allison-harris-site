@@ -17,7 +17,7 @@ export const brand = {
   // scripts/site_name_match.py): Google's public name for the main profile,
   // or the full new name once the rename switched the site. Read through
   // src/lib/siteName.ts googleNameOr(). Empty = each block's older field.
-  googleName: "FIX Restoration - 24/7 Emergency Plumbing, Water & Fire Damage Restoration",
+  googleName: "FIX Water Damage Restoration & Emergency Plumbing",
   domain: "fixofutah.com",
   canonicalUrl: "https://fixofutah.com",
   phone: "(801) 930-9750",
