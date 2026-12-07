@@ -60,7 +60,7 @@ export const brand = {
   imagesBase: "https://images.fixofutah.com",
   googleMapsApiKey: "",
   // Analytics — set post-scaffold (scripts/analytics_set.py / create_ga4.py); no-op if empty
-  ga4MeasurementId: "",
+  ga4MeasurementId: "G-DQ4HX6L9N9",
   clarityProjectId: "zkt1hl0ibm",
   logoUrl: "/images/logo.webp",
   licenseNumbers: [] as string[],
