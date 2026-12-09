@@ -61,12 +61,12 @@ Typical costs for storm damage restoration depend heavily on what the storm actu
 
 | Scenario | Typical industry range |
 |---|---|
-| Emergency tarping and boarding only | $300 – $1,200 |
-| Minor roof breach, limited interior water intrusion | $2,500 – $6,000 |
-| Moderate roof damage with ceiling and wall drying | $6,000 – $14,000 |
-| Tree impact with structural repair required | $10,000 – $30,000+ |
-| Siding, window, and multiple roof sections | $8,000 – $20,000 |
-| Full storm restoration with interior rebuild | $15,000 – $40,000+ |
+| Emergency tarping and boarding only | $300 to $1,200 |
+| Minor roof breach, limited interior water intrusion | $2,500 to $6,000 |
+| Moderate roof damage with ceiling and wall drying | $6,000 to $14,000 |
+| Tree impact with structural repair required | $10,000 to $30,000+ |
+| Siding, window, and multiple roof sections | $8,000 to $20,000 |
+| Full storm restoration with interior rebuild | $15,000 to $40,000+ |
 
 Homeowners insurance typically covers sudden storm damage, wind, hail, falling trees, and resulting water intrusion, when the loss is documented and reported promptly. Maintenance-related deterioration and pre-existing conditions are generally excluded, which is another reason thorough photo documentation from the first hour matters.
 

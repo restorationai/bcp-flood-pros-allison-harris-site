@@ -56,12 +56,12 @@ Typical costs vary significantly based on the size of the affected area, the cat
 
 | Scenario | Typical range |
 |---|---|
-| Single room, clean water (Cat 1), no material removal | $1,200 – $3,500 |
-| Single room, gray water (Cat 2), partial drywall removal | $2,500 – $6,000 |
-| Multi-room or whole-floor clean water loss | $4,000 – $10,000 |
-| Finished basement, clean water | $5,000 – $15,000 |
-| Category 3 (sewage/floodwater), any size | $7,000 – $30,000+ |
-| Crawl space water intrusion | $2,000 – $8,000 |
+| Single room, clean water (Cat 1), no material removal | $1,200 to $3,500 |
+| Single room, gray water (Cat 2), partial drywall removal | $2,500 to $6,000 |
+| Multi-room or whole-floor clean water loss | $4,000 to $10,000 |
+| Finished basement, clean water | $5,000 to $15,000 |
+| Category 3 (sewage/floodwater), any size | $7,000 to $30,000+ |
+| Crawl space water intrusion | $2,000 to $8,000 |
 
 Every loss is different, and FIX Restoration provides a written scope before work begins so there are no surprises. Homeowners insurance typically covers sudden and accidental water damage, a burst pipe, appliance failure, or roof leak from a storm, but generally excludes gradual leaks and flood events, which require separate flood coverage.
 

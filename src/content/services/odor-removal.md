@@ -53,12 +53,12 @@ Typical costs for professional odor elimination vary significantly based on the 
 
 | Scenario | Typical industry range |
 |---|---|
-| Single room, isolated odor source | $300 – $800 |
-| Whole-home hydroxyl or ozone treatment | $800 – $2,500 |
-| Smoke odor after a contained fire (1–2 rooms) | $1,500 – $4,000 |
-| Whole-structure smoke deodorization with duct treatment | $3,500 – $10,000+ |
-| Sewage or biohazard odor with source removal | $1,200 – $5,000 |
-| Long-term pet urine with subfloor treatment | $800 – $3,500 |
+| Single room, isolated odor source | $300 to $800 |
+| Whole-home hydroxyl or ozone treatment | $800 to $2,500 |
+| Smoke odor after a contained fire (1–2 rooms) | $1,500 to $4,000 |
+| Whole-structure smoke deodorization with duct treatment | $3,500 to $10,000+ |
+| Sewage or biohazard odor with source removal | $1,200 to $5,000 |
+| Long-term pet urine with subfloor treatment | $800 to $3,500 |
 
 Homeowners insurance typically covers odor removal when the odor results from a covered peril, such as a fire, burst pipe, or sewage backup. Odors from long-term pet damage or gradual neglect are generally not covered.
 

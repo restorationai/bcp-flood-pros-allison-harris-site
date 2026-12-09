@@ -55,12 +55,12 @@ Typical costs for renovation and remodeling work vary significantly based on sco
 
 | Scenario | Typical industry range |
 |---|---|
-| Single bathroom remodel (cosmetic) | $6,000 – $15,000 |
-| Full bathroom remodel with layout changes | $15,000 – $35,000 |
-| Kitchen remodel (mid-range finishes) | $25,000 – $60,000 |
-| Post-damage room rebuild (single room) | $8,000 – $25,000 |
-| Whole-home post-damage reconstruction | $40,000 – $150,000+ |
-| Basement finish or remodel | $20,000 – $55,000 |
+| Single bathroom remodel (cosmetic) | $6,000 to $15,000 |
+| Full bathroom remodel with layout changes | $15,000 to $35,000 |
+| Kitchen remodel (mid-range finishes) | $25,000 to $60,000 |
+| Post-damage room rebuild (single room) | $8,000 to $25,000 |
+| Whole-home post-damage reconstruction | $40,000 to $150,000+ |
+| Basement finish or remodel | $20,000 to $55,000 |
 
 ## Seasonal and regional considerations
 

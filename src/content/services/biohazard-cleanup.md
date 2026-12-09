@@ -56,12 +56,12 @@ Typical costs for biohazard remediation vary significantly based on the size of 
 
 | Scenario | Typical industry range |
 |---|---|
-| Small area, single hard surface (bathroom tile, sealed concrete) | $1,500 – $3,500 |
-| Single room with porous flooring or drywall involvement | $3,000 – $7,500 |
-| Multi-room or multi-surface loss | $6,000 – $15,000 |
-| Unattended death, extended timeline | $8,000 – $20,000+ |
-| Sharps and needle cleanup (vehicle, unit, or outdoor area) | $500 – $2,500 |
-| Infectious material cleanup following illness or medical event | $1,200 – $4,000 |
+| Small area, single hard surface (bathroom tile, sealed concrete) | $1,500 to $3,500 |
+| Single room with porous flooring or drywall involvement | $3,000 to $7,500 |
+| Multi-room or multi-surface loss | $6,000 to $15,000 |
+| Unattended death, extended timeline | $8,000 to $20,000+ |
+| Sharps and needle cleanup (vehicle, unit, or outdoor area) | $500 to $2,500 |
+| Infectious material cleanup following illness or medical event | $1,200 to $4,000 |
 
 Every loss is different, and FIX Restoration provides a written scope of work before any work begins so you know exactly what is included. Homeowners insurance frequently covers biohazard remediation when the loss is sudden and accidental, call your carrier early, and ask specifically about "biohazard" or "trauma scene cleanup" coverage, as it is sometimes listed as a separate endorsement.
 

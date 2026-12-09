@@ -51,11 +51,11 @@ Typical costs depend heavily on how far the mold has spread, what materials are 
 
 | Scenario | Typical industry range |
 |---|---|
-| Single surface area, limited growth (< 10 sq ft) | $500 – $1,500 |
-| Single room, drywall and insulation removal | $1,500 – $4,000 |
-| Bathroom or laundry with subfloor involvement | $2,500 – $6,000 |
-| Crawl space remediation | $3,000 – $8,000 |
-| Whole-basement or multi-room spread | $6,000 – $15,000+ |
+| Single surface area, limited growth (< 10 sq ft) | $500 to $1,500 |
+| Single room, drywall and insulation removal | $1,500 to $4,000 |
+| Bathroom or laundry with subfloor involvement | $2,500 to $6,000 |
+| Crawl space remediation | $3,000 to $8,000 |
+| Whole-basement or multi-room spread | $6,000 to $15,000+ |
 
 Every loss is different, and FIX Restoration provides a written scope before any work begins so you know exactly what is included. Homeowners insurance typically covers mold remediation when the mold resulted directly from a covered sudden water loss, a burst pipe, for example, but policies vary widely on standalone mold coverage and often carry sublimits, so reviewing your declarations page early in the process matters.
 

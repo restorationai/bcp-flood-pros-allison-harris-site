@@ -58,11 +58,11 @@ Typical costs for fire damage restoration vary significantly based on the size o
 
 | Scenario | Typical industry range |
 |---|---|
-| Single room, limited soot, no structural damage | $3,000 – $8,000 |
-| Single room with structural damage and water from suppression | $8,000 – $20,000 |
-| Multi-room smoke migration, partial reconstruction | $20,000 – $50,000 |
-| Kitchen fire with full contents pack-out | $15,000 – $35,000 |
-| Whole-home loss with major structural damage | $80,000 – $200,000+ |
+| Single room, limited soot, no structural damage | $3,000 to $8,000 |
+| Single room with structural damage and water from suppression | $8,000 to $20,000 |
+| Multi-room smoke migration, partial reconstruction | $20,000 to $50,000 |
+| Kitchen fire with full contents pack-out | $15,000 to $35,000 |
+| Whole-home loss with major structural damage | $80,000 to $200,000+ |
 
 Every fire loss is different, and FIX Restoration provides a written scope of work before any work begins. Homeowners insurance typically covers fire damage restoration, including smoke cleanup, contents, and reconstruction, subject to your policy's deductible and coverage limits. FIX Restoration works directly with your carrier and handles the claim documentation.
 

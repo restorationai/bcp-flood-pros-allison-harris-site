@@ -58,11 +58,11 @@ Typical costs for water damage drying equipment rental vary based on the size of
 
 | Scenario | Typical range |
 |---|---|
-| Single room, clean water, 2–3 day dry | $300 – $700 |
-| Single room, full equipment package, 4–5 days | $600 – $1,200 |
-| Multi-room loss, 5–7 day dry | $1,200 – $2,800 |
-| Finished basement, full package, 7–10 days | $2,000 – $4,500 |
-| Commercial space or large-scale loss | $4,500 – $10,000+ |
+| Single room, clean water, 2–3 day dry | $300 to $700 |
+| Single room, full equipment package, 4–5 days | $600 to $1,200 |
+| Multi-room loss, 5–7 day dry | $1,200 to $2,800 |
+| Finished basement, full package, 7–10 days | $2,000 to $4,500 |
+| Commercial space or large-scale loss | $4,500 to $10,000+ |
 
 Every loss is different, square footage, material types, water category, and hidden moisture all affect how long equipment runs and how many units the job requires. FIX Restoration provides a written scope before work begins so you know exactly what you're renting and why. Standard homeowners insurance typically covers sudden and accidental water losses, including the cost of drying equipment; flood damage from rising groundwater or surface flooding generally requires a separate NFIP or private flood policy.
 

@@ -60,12 +60,12 @@ Typical costs for emergency board-up and tarping vary based on the number of ope
 
 | Scenario | Typical industry range |
 |---|---|
-| Single window or door board-up | $150 – $400 |
-| Multiple openings (3–6 windows/doors) | $400 – $900 |
-| Fire damage board-up, single-story | $800 – $2,500 |
-| Fire damage board-up, two-story or large structure | $2,000 – $5,000+ |
-| Roof tarp, small breach (under 200 sq ft) | $300 – $700 |
-| Roof tarp, large or steep-pitch roof | $700 – $2,000+ |
+| Single window or door board-up | $150 to $400 |
+| Multiple openings (3–6 windows/doors) | $400 to $900 |
+| Fire damage board-up, single-story | $800 to $2,500 |
+| Fire damage board-up, two-story or large structure | $2,000 to $5,000+ |
+| Roof tarp, small breach (under 200 sq ft) | $300 to $700 |
+| Roof tarp, large or steep-pitch roof | $700 to $2,000+ |
 
 Homeowners insurance typically covers emergency board-up and tarping as a mitigation expense when the underlying loss, fire, storm, vandalism, or sudden structural failure, is a covered peril. Documenting the work thoroughly is what gets that line item approved.
 

@@ -61,11 +61,11 @@ Typical costs for sewage cleanup depend heavily on how far the contamination spr
 
 | Scenario | Typical range |
 |---|---|
-| Single bathroom, minor backup, limited spread | $1,500 – $3,500 |
-| Laundry room or utility area, moderate spread | $2,500 – $5,000 |
-| Finished basement, partial flooding | $4,000 – $10,000 |
-| Finished basement, full flooding with material removal | $8,000 – $20,000+ |
-| Septic overflow affecting crawl space | $5,000 – $15,000 |
+| Single bathroom, minor backup, limited spread | $1,500 to $3,500 |
+| Laundry room or utility area, moderate spread | $2,500 to $5,000 |
+| Finished basement, partial flooding | $4,000 to $10,000 |
+| Finished basement, full flooding with material removal | $8,000 to $20,000+ |
+| Septic overflow affecting crawl space | $5,000 to $15,000 |
 
 Every loss is different, and FIX Restoration provides a written scope of work before any work begins so you know exactly what is being done and why. Homeowners insurance typically covers sudden and accidental sewage backups, particularly sewer line backups, though coverage depends on your specific policy and whether you carry a sewer backup rider. FIX Restoration works with all major insurance carriers and handles claim documentation on your behalf.
 

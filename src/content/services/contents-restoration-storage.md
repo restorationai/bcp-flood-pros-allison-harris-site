@@ -55,12 +55,12 @@ Typical costs depend heavily on the volume of contents, the type of damage, and 
 
 | Scenario | Typical industry range |
 |---|---|
-| Single-room pack-out, water damage only | $800 – $2,500 |
-| Whole-home pack-out, water or fire | $3,500 – $9,000 |
-| Smoke and soot cleaning, moderate volume | $1,500 – $5,000 |
-| Ultrasonic cleaning, hard goods | $500 – $2,000 |
-| Document and photo drying/recovery | $300 – $1,500 |
-| Extended climate-controlled storage (per month) | $200 – $600 |
+| Single-room pack-out, water damage only | $800 to $2,500 |
+| Whole-home pack-out, water or fire | $3,500 to $9,000 |
+| Smoke and soot cleaning, moderate volume | $1,500 to $5,000 |
+| Ultrasonic cleaning, hard goods | $500 to $2,000 |
+| Document and photo drying/recovery | $300 to $1,500 |
+| Extended climate-controlled storage (per month) | $200 to $600 |
 
 Every loss is different, the same square footage with different contents density and damage type can produce very different scopes. FIX Restoration provides a written scope of work before any cleaning or storage begins. Homeowners insurance typically covers contents restoration when the underlying cause of loss (fire, water, storm) is a covered peril, and the inventory documentation generated during pack-out is exactly what carriers need to process that portion of the claim.
 
