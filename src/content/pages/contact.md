@@ -1,7 +1,7 @@
 ---
 archetype: "contact"
 title: "Contact FIX Restoration | Restoration in American Fork"
-h1: "Contact FIX Restoration"
+h1: "Contact FIX Water Damage Restoration & Emergency Plumbing"
 meta_description: "Call (801) 930-9750 for restoration services in American Fork and surrounding areas. Free estimates. Direct insurance billing."
 primary_keyword: "fix restoration contact"
 secondary_keywords: ["restoration company contact"]
