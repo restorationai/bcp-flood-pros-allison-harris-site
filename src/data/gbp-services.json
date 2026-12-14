@@ -3,14 +3,21 @@
     "Basement Flood Cleanup",
     "Flooded Basement Cleanup"
   ],
+  "contents-restoration-storage": [
+    "Content Pack-out"
+  ],
   "emergency-board-up-tarping": [
     "Emergency Tarping",
     "Roof Tarping"
   ],
   "emergency-water-removal": [
+    "Carpet Water Extraction",
+    "Dehumidifying and Drying",
     "Flood Water Removal",
     "Standing Water Removal",
-    "Water Extraction"
+    "Structural Drying",
+    "Water Extraction",
+    "Water Removal and Drying"
   ],
   "flood-damage-restoration": [
     "Emergency Flood Restoration",
@@ -18,6 +25,9 @@
   ],
   "general-contracting": [
     "General Contractor"
+  ],
+  "large-loss-response": [
+    "Large Loss Restoration"
   ],
   "odor-removal": [
     "Odor Control & Deodorization",
@@ -28,19 +38,26 @@
   ],
   "sewage-cleanup": [
     "Basement Sewage Cleanup",
-    "Category 3 Water Cleanup"
+    "Category 3 Water Cleanup",
+    "Sewage Backup Cleanup"
   ],
   "smoke-damage-restoration": [
     "Soot Removal"
   ],
   "storm-damage-restoration": [
-    "Hurricane Damage Restoration"
+    "Hurricane Damage Restoration",
+    "Storm & Wind Damage Restoration",
+    "Wind Damage Repair"
+  ],
+  "trauma-scene-cleanup": [
+    "Crime Scene Cleanup"
   ],
   "water-damage-restoration": [
     "Water Mitigation",
     "Wet Carpet Drying"
   ],
   "water-heater-flood-cleanup": [
-    "Flood Cleanup"
+    "Flood Cleanup",
+    "Water Heater Leak Cleanup"
   ]
 }
