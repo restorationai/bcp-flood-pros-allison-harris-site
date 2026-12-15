@@ -1,6 +1,6 @@
 {
  "/": {
-  "modified": "2026-12-10",
+  "modified": "2026-12-15",
   "published": "2026-09-08"
  },
  "/about/": {
@@ -18,6 +18,10 @@
  "/blog/basement-flood-cleanup-cost-in-american-fork-ut/": {
   "modified": "2026-11-02",
   "published": "2026-11-02"
+ },
+ "/blog/best-commercial-flood-damage-repair-company-in-american-fork-ut/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/blog/best-commercial-mold-remediation-company-in-american-fork-ut/": {
   "modified": "2026-11-13",
@@ -1464,7 +1468,7 @@
   "published": "2026-09-30"
  },
  "/services/contents-restoration-storage/": {
-  "modified": "2026-12-10",
+  "modified": "2026-12-14",
   "published": "2026-09-08"
  },
  "/services/emergency-board-up-tarping/": {
@@ -1472,7 +1476,7 @@
   "published": "2026-09-08"
  },
  "/services/emergency-water-removal/": {
-  "modified": "2026-12-10",
+  "modified": "2026-12-14",
   "published": "2026-09-30"
  },
  "/services/fire-damage-restoration/": {
@@ -1496,7 +1500,7 @@
   "published": "2026-09-30"
  },
  "/services/large-loss-response/": {
-  "modified": "2026-12-10",
+  "modified": "2026-12-14",
   "published": "2026-09-30"
  },
  "/services/mold-inspection-testing/": {
@@ -1520,7 +1524,7 @@
   "published": "2026-09-23"
  },
  "/services/sewage-cleanup/": {
-  "modified": "2026-12-10",
+  "modified": "2026-12-14",
   "published": "2026-09-08"
  },
  "/services/smoke-damage-restoration/": {
@@ -1528,11 +1532,11 @@
   "published": "2026-09-30"
  },
  "/services/storm-damage-restoration/": {
-  "modified": "2026-12-10",
+  "modified": "2026-12-14",
   "published": "2026-09-08"
  },
  "/services/trauma-scene-cleanup/": {
-  "modified": "2026-12-10",
+  "modified": "2026-12-14",
   "published": "2026-10-08"
  },
  "/services/water-damage-restoration/": {
@@ -1540,7 +1544,7 @@
   "published": "2026-09-08"
  },
  "/services/water-heater-flood-cleanup/": {
-  "modified": "2026-12-10",
+  "modified": "2026-12-14",
   "published": "2026-09-30"
  },
  "/services/water-leak-detection/": {
