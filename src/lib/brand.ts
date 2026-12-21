@@ -6,7 +6,7 @@ export const brand = {
   slug: "bcp-flood-pros-allison-harris",
   displayName: "FIX Restoration",
   shortName: "FIX Restoration",
-  legalName: "FIX Restoration",
+  legalName: "BCP FIX Restoration LLC",
   // Registered DBA / trade name — filled by rename_site_sync.py the moment
   // the state approves the client's DBA filing (empty until then). When set,
   // the footer carries the "[legal] doing business as [DBA]" line and schema
