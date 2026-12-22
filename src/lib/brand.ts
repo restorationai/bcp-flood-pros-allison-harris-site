@@ -80,14 +80,14 @@ export const brand = {
   // GBP rating fields — synced from the live Google Business Profile by
   // scripts/sync_brand_reviews.py; never hand-edited (real ratings only).
   gbpRatingValue: "4.9",
-  gbpReviewCount: "557",
+  gbpReviewCount: "558",
   gbpReviews: [
+    { author: "Stephen", rating: 5, text: "We Had A Flood Worst thing ever is having a flood while you’re on vacation. That’s exactly what happened to us. Thankfully our granddaughter was at our house and the water was turned off relatively quickly. Nonetheless, two bedrooms, a family room, a hallway, and a bathroom were flooded. FIX was…", when: "December 2026" },
+    { author: "Gabrielle", rating: 5, text: "Best company to use if you have any flood problems. They respond so fast and very professional!", when: "December 2026" },
+    { author: "Alycia", rating: 5, text: "We had them make repairs to a basement flood from a pipe leak. They came out quickly and were able to fix everything…prices were clear and they were clean.", when: "December 2026" },
     { author: "Elizabeth", rating: 5, text: "They were very kind and helpful. I would work with them again if needed!", when: "December 2026" },
     { author: "Samantha", rating: 5, text: "This is the best company ever! They were detail oriented and helped so much.", when: "December 2026" },
     { author: "Nick", rating: 5, text: "FIX RESTORATION Assisted with The management and restoration resulting from water damage due to plumbing failure in my home’s basement. Everything that was required from providing estimates and providing technical information to facilitate my insurance claim to mitigating water damage as soon as…", when: "November 2026" },
-    { author: "Fredfullmer@Yahoo.Com", rating: 5, text: "We were grateful for the wonderful job that was done on my mother’s shower.", when: "November 2026" },
-    { author: "Jennifer", rating: 5, text: "Prompt response and gave all details up front before doing the work.", when: "November 2026" },
-    { author: "Kimberly", rating: 5, text: "Very knowledgeable, easy to work with, and overall great experience!", when: "November 2026" },
   ] as { author: string; rating: number; text: string; when: string }[],
   tagline: "24/7 restoration services in American Fork, UT.",
   ctaLabel: "24/7 Emergency Line",

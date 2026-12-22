@@ -54,7 +54,7 @@ TJ Contractors is a general contractor based in Lehi, UT, with a 4.8-star Google
 
 | Company | Google Rating | Reviews | 24/7 Emergency |
 | --- | --- | --- | --- |
-| FIX Restoration | 4.9 | 557 | Yes |
+| FIX Restoration | 4.9 | 558 | Yes |
 | KDK Construction, LLC | 4.6 | 33 | Not listed |
 | Stewart Construction LLC | 5.0 | 33 | Not listed |
 | Forte Builders, LLC | 4.6 | 56 | Not listed |

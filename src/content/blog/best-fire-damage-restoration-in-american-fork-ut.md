@@ -60,7 +60,7 @@ Wasatch Disaster Solutions is based in American Fork and is listed on Google und
 
 | Company | Google Rating | Reviews | 24/7 Emergency |
 | --- | --- | --- | --- |
-| FIX Restoration | 4.9 | 557 | Yes |
+| FIX Restoration | 4.9 | 558 | Yes |
 | Disaster Professionals | 5.0 | 3 | Not listed |
 | ServiceMaster Restore by A3 | 4.9 | 485 | Not listed |
 | Disaster Repair Team | 4.9 | 168 | Not listed |
