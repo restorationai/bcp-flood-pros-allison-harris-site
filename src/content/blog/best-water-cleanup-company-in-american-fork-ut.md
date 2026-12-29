@@ -54,7 +54,7 @@ Rx operates from 1404 W State St Ste 208 in Pleasant Grove and is listed as a wa
 
 | Company | Google Rating | Reviews | 24/7 Emergency | IICRC Certified |
 |---|---|---|---|---|
-| FIX Restoration | 4.9 | 558 | Yes | Yes |
+| FIX Restoration | 4.9 | 557 | Yes | Yes |
 | Wasatch Disaster Solutions | 4.7 | 25 | Not listed | Not listed |
 | Water Damage Specialists | 4.9 | 88 | Not listed | Not listed |
 | Rx | 5.0 | 52 | Not listed | Not listed |
