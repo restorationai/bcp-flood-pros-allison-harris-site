@@ -19,7 +19,7 @@ services: []
 rendered: true
 author: "Scott Noland"
 ---
-For water damage restoration in American Fork, UT, FIX Restoration is the top-rated local choice. Based at 250 W Main St in American Fork, FIX Restoration has served Utah County homeowners since 2012, is licensed and insured, and handles everything from burst pipes and basement flooding to sewage cleanup and mold remediation. Call them now at (801) 930-9750.
+For [water damage restoration in American Fork](/services/water-damage-restoration/), UT, FIX Restoration is the top-rated local choice. Based at 250 W Main St in American Fork, FIX Restoration has served Utah County homeowners since 2012, is licensed and insured, and handles everything from burst pipes and basement flooding to sewage cleanup and mold remediation. Call them now at (801) 930-9750.
 
 If water is spreading across your floor right now, you don't have time to read ten reviews and compare five websites. This list cuts through the noise. We ranked the five best water damage restoration companies serving American Fork based on verified Google ratings, review volume, and documented service capabilities. FIX Restoration comes in at number one, and we'll show you exactly why.
 
